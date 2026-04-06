@@ -32,3 +32,18 @@ Adding Plots gives what appears to be a warning (exit code is 1)
 ```
 Info Packages marked with ⌅ have new versions available but compatibility constraints restrict them from upgrading. To see why use `status --outdated -m`
 ```
+
+Adding the optimimization pulls in a few hundred packages including SciML base and we end up with one warning.
+
+```
+   3439.2 ms  ✓ Symbolics → SymbolicsPreallocationToolsExt
+ 158254.7 ms  ✓ ModelingToolkitBase
+  14755.5 ms  ✓ ModelingToolkitBase → MTKLatexifyExt
+  16208.3 ms  ✓ OptimizationMOI
+  16768.9 ms  ✓ ModelingToolkitBase → MTKChainRulesCoreExt
+  82 dependencies successfully precompiled in 348 seconds. 419 already precompiled.
+  1 dependency had output during precompilation:
+┌ OptimizationMOI
+│  WARNING: could not import ModelingToolkitBase.mergedefaults into OptimizationMOI
+└  
+```
