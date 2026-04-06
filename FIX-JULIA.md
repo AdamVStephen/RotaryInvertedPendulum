@@ -27,3 +27,8 @@ Run
 ~/.juliaup/bin/julia --startup-file=no --project=. -e 'using Pkg; Pkg.resolve(); Pkg.instantiate(); Pkg.precompile()'
 ```
 
+Adding Plots gives what appears to be a warning (exit code is 1)
+
+```
+Info Packages marked with ⌅ have new versions available but compatibility constraints restrict them from upgrading. To see why use `status --outdated -m`
+```
