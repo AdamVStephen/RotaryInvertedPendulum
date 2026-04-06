@@ -2,7 +2,7 @@
 
 julia_version = "1.11.6"
 manifest_format = "2.0"
-project_hash = "e2862a91b7f385708731cdfd2bba1a1218a3aa15"
+project_hash = "0f7bfa059bd0b696505c4d550df7b939767fdf93"
 
 [[deps.ADTypes]]
 git-tree-sha1 = "f7304359109c768cf32dc5fa2d371565bb63b68a"
@@ -320,6 +320,11 @@ weakdeps = ["SparseArrays"]
 
     [deps.ChainRulesCore.extensions]
     ChainRulesCoreSparseArraysExt = "SparseArrays"
+
+[[deps.ChirpSignal]]
+git-tree-sha1 = "43a9743cb8083fe3e55b5d58e6682820516bde80"
+uuid = "f60141a0-4cd3-11eb-3573-695a6f1942a1"
+version = "0.1.2"
 
 [[deps.CloseOpenIntervals]]
 deps = ["Static", "StaticArrayInterface"]

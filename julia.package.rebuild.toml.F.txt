@@ -1,0 +1,4 @@
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Project.toml`
+  [f60141a0] + ChirpSignal v0.1.2
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Manifest.toml`
+  [f60141a0] + ChirpSignal v0.1.2
