@@ -1,0 +1,20 @@
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Project.toml`
+  [8bb1440f] + DelimitedFiles v1.9.1
+  [10745b16] + Statistics v1.11.1
+  [37e2e46d] ~ LinearAlgebra ⇒ v1.11.0
+  [2f01184e] ~ SparseArrays ⇒ v1.11.0
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Manifest.toml`
+  [8bb1440f] + DelimitedFiles v1.9.1
+  [10745b16] + Statistics v1.11.1
+  [56f22d72] + Artifacts v1.11.0
+  [8f399da3] + Libdl v1.11.0
+  [37e2e46d] + LinearAlgebra v1.11.0
+  [a63ad114] + Mmap v1.11.0
+  [9a3f8284] + Random v1.11.0
+  [ea8e919c] + SHA v0.7.0
+  [9e88b42a] + Serialization v1.11.0
+  [2f01184e] + SparseArrays v1.11.0
+  [e66e0078] + CompilerSupportLibraries_jll v1.1.1+0
+  [4536629a] + OpenBLAS_jll v0.3.27+1
+  [bea87d4a] + SuiteSparse_jll v7.7.0+0
+  [8e850b90] + libblastrampoline_jll v5.11.0+0
