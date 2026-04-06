@@ -1,0 +1,13 @@
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Project.toml`
+  [a6e380b2] + ControlSystems v1.15.2
+    Updating `~/github.com/AdamVStephen/RotaryInvertedPendulum.A/Manifest.toml`
+  [a6e380b2] + ControlSystems v1.15.2
+  [aaaaaaaa] + ControlSystemsBase v1.20.3
+  [e91730f6] + Hungarian v0.7.0
+  [7a12625a] + LinearMaps v3.11.4
+  [99c1a7ee] + MatrixEquations v2.5.6
+  [48965c70] + MatrixPencils v1.9.1
+  [f27b6e38] + Polynomials v4.1.1
+Precompiling project...
+   5240.0 ms  ✓ ControlSystems
+  1 dependency successfully precompiled in 8 seconds. 629 already precompiled.
