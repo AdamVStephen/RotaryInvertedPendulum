@@ -62,3 +62,22 @@ After adding packages E the result is
 │  WARNING: using DiffEqNoiseProcess.save_noise! in module StochasticDiffEqCore conflicts with an existing identifier.
 ```
 └  
+
+After erbuilding the environment successively (and possibly in a different order...) it is possible to 
+resolve all packages and to start the application, but we get the following runtime error.
+
+
+```
+ERROR: LoadError: UndefVarError: `simplify` not defined in `RotaryInvertedPendulum`
+Hint: It looks like two or more modules export different bindings with this name, resulting in ambiguity. Try explicitly importing it from a particular module, or qualifying the name with the module it should come from.
+Hint: a global variable of this name may be made accessible by importing SymbolicUtils in the current active module Main
+Hint: a global variable of this name may be made accessible by importing Symbolics in the current active module Main
+Hint: a global variable of this name may be made accessible by importing JuMP in the current active module Main
+Stacktrace:
+ [1] generate_dynamics(dyn_params::Tuple{Vector{Float16}, Float16, Matrix{Float64}, Float64, Float64}, x_equil::Vector{Float64})
+   @ RotaryInvertedPendulum ~/github.com/AdamVStephen/RotaryInvertedPendulum.A/src/modelling_funcs.jl:131
+ [2] top-level scope
+   @ ~/github.com/AdamVStephen/RotaryInvertedPendulum.A/src/main.jl:9
+in expression starting at /home/astephen/github.com/AdamVStephen/RotaryInvertedPendulum.A/src/main.jl:9
+```
+
