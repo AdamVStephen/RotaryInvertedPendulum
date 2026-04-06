@@ -47,3 +47,18 @@ Adding the optimimization pulls in a few hundred packages including SciML base a
 │  WARNING: could not import ModelingToolkitBase.mergedefaults into OptimizationMOI
 └  
 ```
+
+After adding packages E the result is
+
+```
+  11529.8 ms  ✓ OrdinaryDiffEq
+   7698.8 ms  ✓ DelayDiffEq → DelayDiffEqStochasticDiffEqCoreExt
+ 189731.1 ms  ✓ BoundaryValueDiffEqFIRK
+  21754.5 ms  ✓ BoundaryValueDiffEq
+  25949.4 ms  ✓ DifferentialEquations
+  73 dependencies successfully precompiled in 279 seconds. 542 already precompiled.
+  1 dependency had output during precompilation:
+┌ StochasticDiffEqCore
+│  WARNING: using DiffEqNoiseProcess.save_noise! in module StochasticDiffEqCore conflicts with an existing identifier.
+```
+└  
